@@ -85,6 +85,25 @@
   </a>
 </p>
 
+<!-- ─────────── UNOFFICIAL DECORATIVE S-RANK BADGE (NOT LIVE GITHUB STATS) ─────────── -->
+
+<p>
+  <img src="https://img.shields.io/badge/DECORATIVE_RANK-S_%E2%9C%A6_FLORAL_REVERIE-c8b6e8?style=for-the-badge&labelColor=24202c&logo=github&logoColor=f4ede2" alt="Unofficial decorative S-Rank badge — Floral Reverie" /><br/>
+  <sub><em>Unofficial decorative S-Rank achievement badge — live GitHub statistics are displayed above.</em></sub>
+</p>
+
+<!--
+  OPTIONAL: DISPLAY THE EXACT RECREATED S-RANK STATS CARD (`github-stats-s-rank.svg`)
+  GitHub strips raw inline <svg> and data:image/svg+xml URIs inside README.md.
+  To show the standalone `github-stats-s-rank.svg` card WITHOUT uploading files
+  to your profile repo:
+    1. Paste `github-stats-s-rank.svg` into a GitHub Gist (https://gist.github.com).
+    2. Click "Raw", copy the `https://gist.githubusercontent.com/...` URL.
+    3. Replace the Shields.io <img> above with:
+
+  <img height="150" src="https://gist.githubusercontent.com/AzizZindani11/REPLACE_WITH_GIST_ID/raw/github-stats-s-rank.svg" alt="Aziz Van Meijr.'s GitHub Stats — Unofficial Decorative S-Rank Card" />
+-->
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1724,25:846ea2,50:e2aebe,75:c8b6e8,100:1b1724&height=3" alt="" width="100%" />
 
 <!-- ─────────── FEATURED PROJECTS · VINTAGE HERBARIUM PLATES ─────────── -->
@@ -145,22 +164,3 @@
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/AzizZindani11">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AzizZindani11&bg_color=24202c&color=d8c7b4&line=c8b6e8&point=e2aebe&area=true&area_color=846ea2&title_color=f4ede2&border_color=63537a&hide_border=false&height=210&custom_title=AzizZindani11%20%E2%80%94%20Activity%20Graph" alt="AzizZindani11 Contribution Activity Graph" width="96%" />
-  </a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man contribution graph animation for AzizZindani11" src="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph.svg" width="94%" />
-</picture>
-
-<!-- ─────────── COMPACT FOOTER (capsule-render) ─────────── -->
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c8b6e8,35:7b6696,70:3a2e52,100:1b1724&height=78&section=footer&text=Still%20blooming%20quietly%20%E2%80%94%20learning%2C%20building%2C%20designing.&fontSize=13&fontColor=f4ede2&fontAlignY=72&animation=twinkling" alt="Still blooming quietly — learning, building, designing." width="100%" />
-
-</div>
