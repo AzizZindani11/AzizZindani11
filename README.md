@@ -1,213 +1,166 @@
 <!--
   ═══════════════════════════════════════════════════════════════════════
-    REZE: FLORAL REVERIE — GitHub Profile README for @AzizZindani11
+    REZE: FLORAL REVERIE (External Assets Only) — @AzizZindani11
   ═══════════════════════════════════════════════════════════════════════
-    Before publishing:
-    1. Copy the `assets/` folder into the root of your profile repo:
-       AzizZindani11/AzizZindani11/assets/
-    2. Search for `REPLACE_WITH_` below to plug in your real social links,
-       project repository URLs, and short one-line project notes.
-    3. Optional: copy `workflows/pacman-and-snake.yml` to
-       `.github/workflows/contributions.yml` to auto-generate the
-       Pac-Man (and Snake) contribution SVGs.
+    Zero local uploads required — copy and paste this entire file into
+    your GitHub profile repository (`AzizZindani11/AzizZindani11/README.md`).
+
+    Before publishing, search for `REPLACE_WITH_` to plug in:
+      • Instagram, Facebook, and LinkedIn profile URLs
+      • Repository URLs & one-line notes for Dayloom, My Portfolio,
+        and Fresh & Clean
+
+    Note: Pac-Man SVGs load directly from your existing `output` branch
+    (already returning HTTP 200). All other images load from verified
+    external public URLs.
   ═══════════════════════════════════════════════════════════════════════
 -->
 
 <div align="center">
 
-<!-- ───────────────────────── HERO BANNER ───────────────────────── -->
+<!-- ─────────── HERO HEADER (capsule-render · custom Floral Reverie gradient) ─────────── -->
 
-<img src="assets/hero-banner.jpg" alt="Reze: Floral Reverie — botanical illustration featuring white daisies, lavender sprigs, muted pink anemones, purple irises, a tiny white dove with subtle chromatic glitch, and a soft side-profile silhouette holding a daisy" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1724,35:3a2e52,70:7b6696,100:c8b6e8&height=128&section=header&text=Aziz%20Zindani&fontSize=42&fontColor=f4ede2&fontAlignY=40&desc=REZE%20%C2%B7%20FLORAL%20REVERIE%20%C2%B7%20%40AzizZindani11&descColor=e2aebe&descSize=13&descAlignY=66&animation=fadeIn" alt="Aziz Zindani — Reze: Floral Reverie" width="100%" />
 
-<img src="assets/hero-masthead.svg" alt="Aziz Zindani — Information Systems Student · Technology, Design & Programming · @AzizZindani11" width="100%" />
+<!-- ─────────── EDITORIAL TYPING INTRO (Google Font: Cormorant Garamond) ─────────── -->
 
-<p>
-  <em>Hi, I'm Aziz — an Information Systems student passionate about technology, design, and programming.<br/>
-  I enjoy building projects and continuously improving my skills.</em>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=20&duration=3400&pause=1200&color=C8B6E8&center=true&vCenter=true&width=640&height=32&lines=Information+Systems+Student+%C2%B7+Technology%2C+Design+%26+Programming;Building+projects+%26+continuously+improving+my+skills;Between+petals+%26+static+%C2%B7+%40AzizZindani11" alt="Information Systems Student · Technology, Design & Programming" />
 
-<img src="assets/divider-lace-floral.svg" alt="" width="100%" />
-
-<!-- ───────────────────────── I. ABOUT ME ───────────────────────── -->
-
-<img src="assets/section-about.svg" alt="I. About Me" width="100%" />
+<!-- ─────────── COMPACT IDENTITY · REZE VISUAL · TECH STACK · SOCIALS ─────────── -->
 
 <table>
   <tr>
-    <td width="300" align="center" valign="middle">
-      <img src="assets/about-cameo.jpg" alt="Vintage oval pressed-flower cameo illustration with daisies, lavender, dusty-pink cosmos, and soft ink portrait holding a daisy" width="268" />
+    <td width="275" align="center" valign="middle">
+      <img src="https://media.tenor.com/JhewYm3qjUAAAAAe/reze-reze-movie.png" alt="Reze softly smiling in the rain while holding a white daisy" width="255" /><br/>
+      <sub><em>floral reverie · daisy in the rain</em></sub>
     </td>
     <td valign="middle">
-      <blockquote>
-        <p><strong><em>Field Note · No. 01</em></strong></p>
-        <p>
-          I'm <strong>Aziz Zindani</strong> (<code>@AzizZindani11</code>), an
-          <strong>Information Systems student</strong> who enjoys exploring the
-          intersection of <strong>technology</strong>, <strong>design</strong>,
-          and <strong>programming</strong>.
-        </p>
-        <p>
-          I spend my time crafting thoughtful web interfaces, practicing
-          programming fundamentals, and sharpening both visual design and
-          engineering skills — one project at a time.
-        </p>
-      </blockquote>
       <p>
-        <strong>Focus</strong> &nbsp;·&nbsp; Technology · UI Design · Programming<br/>
-        <strong>Toolbox</strong> &nbsp;·&nbsp; HTML5 · CSS3 · JavaScript · C++ · Figma<br/>
-        <strong>GitHub</strong> &nbsp;·&nbsp; <a href="https://github.com/AzizZindani11">@AzizZindani11</a>
+        Hi, I'm <strong>Aziz Zindani</strong> (<code>@AzizZindani11</code>) — an
+        <strong>Information Systems student</strong> passionate about
+        <strong>technology, design, and programming</strong>. I enjoy building
+        projects and continuously improving my skills.
       </p>
-      <!-- Optional: add location, currently learning, pronouns, or email here when you're ready. -->
+      <p>
+        <strong>Stack</strong> &nbsp;·&nbsp;
+        <sub>HTML5 · CSS3 · JavaScript · C++ · Figma</sub><br/>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=html,css,js,cpp,figma&theme=dark" alt="HTML5, CSS3, JavaScript, C++, Figma" height="40" />
+        </a>
+      </p>
+      <!-- TODO: Replace the 3 placeholder social links below (Instagram, Facebook, LinkedIn). -->
+      <p>
+        <strong>Connect</strong> &nbsp;·&nbsp;
+        <a href="https://instagram.com/REPLACE_WITH_INSTAGRAM_HANDLE">
+          <img src="https://cdn.simpleicons.org/instagram/e2aebe" alt="Instagram" height="17" align="absmiddle" /> Instagram
+        </a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/AzizZindani11">
+          <img src="https://cdn.simpleicons.org/github/c8b6e8" alt="GitHub" height="17" align="absmiddle" /> GitHub
+        </a>
+        &nbsp;·&nbsp;
+        <a href="https://facebook.com/REPLACE_WITH_FACEBOOK_HANDLE">
+          <img src="https://cdn.simpleicons.org/facebook/a6b8ea" alt="Facebook" height="17" align="absmiddle" /> Facebook
+        </a>
+        &nbsp;·&nbsp;
+        <a href="https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_HANDLE">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="17" align="absmiddle" /> LinkedIn
+        </a>
+      </p>
     </td>
   </tr>
 </table>
 
-<img src="assets/divider-dove-glitch.svg" alt="Decorative gliding white dove divider" width="100%" />
-
-<!-- ───────────────────────── II. TECH STACK ───────────────────────── -->
-
-<img src="assets/section-stack.svg" alt="II. Tech Stack" width="100%" />
+<!-- ─────────── COMPACT GITHUB STATISTICS (single desktop row) ─────────── -->
 
 <p>
-  <sub><em>Tools and languages from my current profile stack — pressed and cataloged like herbarium specimens.</em></sub>
-</p>
-
-<p>
-  <img src="assets/badge-html5.svg" alt="HTML5 — Structure" width="154" />&nbsp;<img src="assets/badge-css3.svg" alt="CSS3 — Styling" width="154" />&nbsp;<img src="assets/badge-javascript.svg" alt="JavaScript — Scripting" width="154" />&nbsp;<img src="assets/badge-cplusplus.svg" alt="C++ — Programming" width="154" />&nbsp;<img src="assets/badge-figma.svg" alt="Figma — UI & Design" width="154" />
-</p>
-
-<img src="assets/divider-lace-floral.svg" alt="" width="100%" />
-
-<!-- ───────────────────────── III. CONNECT WITH ME ───────────────────────── -->
-
-<img src="assets/section-connect.svg" alt="III. Connect With Me" width="100%" />
-
-<p>
-  <sub><em>Find me across the web — replace the placeholder links below with your actual profile URLs.</em></sub>
-</p>
-
-<!-- TODO: Replace the 3 placeholder URLs below (Instagram, Facebook, LinkedIn) with your real handles. -->
-<p>
-  <a href="https://instagram.com/REPLACE_WITH_INSTAGRAM_HANDLE">
-    <img src="assets/social-instagram.svg" alt="Instagram" width="186" />
-  </a>&nbsp;
   <a href="https://github.com/AzizZindani11">
-    <img src="assets/social-github.svg" alt="GitHub — @AzizZindani11" width="186" />
-  </a>&nbsp;
-  <a href="https://facebook.com/REPLACE_WITH_FACEBOOK_HANDLE">
-    <img src="assets/social-facebook.svg" alt="Facebook" width="186" />
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_HANDLE">
-    <img src="assets/social-linkedin.svg" alt="LinkedIn" width="186" />
+    <img height="118" src="https://github-readme-stats.vercel.app/api?username=AzizZindani11&show_icons=true&hide_border=false&bg_color=24202c&title_color=f4ede2&text_color=d8c7b4&icon_color=c8b6e8&border_color=63537a&border_radius=7" alt="AzizZindani11 GitHub Stats" />
+  </a>
+  <a href="https://github.com/AzizZindani11">
+    <img height="118" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzizZindani11&layout=compact&hide_border=false&bg_color=24202c&title_color=f4ede2&text_color=d8c7b4&border_color=63537a&border_radius=7" alt="AzizZindani11 Top Languages" />
+  </a>
+  <a href="https://github.com/AzizZindani11">
+    <img height="118" src="https://streak-stats.demolab.com?user=AzizZindani11&background=24202c&border=63537a&stroke=4e3f63&ring=c8b6e8&fire=e2aebe&currStreakNum=f4ede2&sideNums=f4ede2&currStreakLabel=c8b6e8&sideLabels=d8c7b4&dates=b7a9c4&border_radius=7" alt="AzizZindani11 GitHub Streak Stats" />
   </a>
 </p>
 
-<img src="assets/divider-lace-floral.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1724,25:846ea2,50:e2aebe,75:c8b6e8,100:1b1724&height=3" alt="" width="100%" />
 
-<!-- ───────────────────────── IV. FEATURED PROJECTS ───────────────────────── -->
+<!-- ─────────── FEATURED PROJECTS · VINTAGE HERBARIUM PLATES ─────────── -->
 
-<img src="assets/section-projects.svg" alt="IV. Featured Projects" width="100%" />
+<sub>✦ &nbsp; <strong>F E A T U R E D &nbsp; P R O J E C T S</strong> &nbsp; · &nbsp; <em>pressed archive</em> &nbsp; ✦</sub>
 
-<!-- TODO: Replace each REPLACE_WITH_... repository URL and short description with real project details. -->
+<!-- TODO: Replace each REPLACE_WITH_... repository link and short description. -->
 <table>
   <tr>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/AzizZindani11/REPLACE_WITH_DAYLOOM_REPO">
-        <img src="assets/project-dayloom.svg" alt="Dayloom — Featured Project" width="100%" />
-      </a>
-      <p>
-        <sub><em>Add a short one-line summary, live demo link, and stack tags for <strong>Dayloom</strong> here.</em></sub>
-      </p>
+    <td width="132" align="center" valign="middle">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_60%29_%286972249268%29.jpg/330px-K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_60%29_%286972249268%29.jpg" alt="Lavandula vera vintage botanical illustration — Köhler's Medizinal-Pflanzen, Plate 60" height="158" /><br/>
+      <sub><em>Lavandula vera</em></sub>
     </td>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/AzizZindani11/REPLACE_WITH_PORTFOLIO_REPO">
-        <img src="assets/project-portfolio.svg" alt="My Portfolio — Personal Archive" width="100%" />
-      </a>
-      <p>
-        <sub><em>Add a short one-line summary, live demo link, and stack tags for <strong>My Portfolio</strong> here.</em></sub>
-      </p>
+    <td valign="middle">
+      <table>
+        <thead>
+          <tr>
+            <th align="left">No.</th>
+            <th align="left">Project</th>
+            <th align="left">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>01</code></td>
+            <td><a href="https://github.com/AzizZindani11/REPLACE_WITH_DAYLOOM_REPO"><strong>Dayloom</strong></a></td>
+            <td><sub><em>Add one-line description &amp; stack tags</em></sub></td>
+          </tr>
+          <tr>
+            <td><code>02</code></td>
+            <td><a href="https://github.com/AzizZindani11/REPLACE_WITH_PORTFOLIO_REPO"><strong>My Portfolio</strong></a></td>
+            <td><sub><em>Add one-line description &amp; live demo URL</em></sub></td>
+          </tr>
+          <tr>
+            <td><code>03</code></td>
+            <td><a href="https://github.com/AzizZindani11/REPLACE_WITH_FRESH_AND_CLEAN_REPO"><strong>Fresh &amp; Clean</strong></a></td>
+            <td><sub><em>Add one-line description &amp; stack tags</em></sub></td>
+          </tr>
+        </tbody>
+      </table>
     </td>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/AzizZindani11/REPLACE_WITH_FRESH_AND_CLEAN_REPO">
-        <img src="assets/project-fresh-clean.svg" alt="Fresh & Clean — Featured Project" width="100%" />
-      </a>
-      <p>
-        <sub><em>Add a short one-line summary, live demo link, and stack tags for <strong>Fresh &amp; Clean</strong> here.</em></sub>
-      </p>
+    <td width="132" align="center" valign="middle">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Iris_%C3%97_germanica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-211.jpg/330px-Iris_%C3%97_germanica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-211.jpg" alt="Iris germanica vintage botanical illustration — Köhler's Medizinal-Pflanzen, Plate 211" height="158" /><br/>
+      <sub><em>Iris × germanica</em></sub>
     </td>
   </tr>
 </table>
 
-<img src="assets/divider-dove-glitch.svg" alt="Decorative gliding white dove divider" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1724,25:846ea2,50:e2aebe,75:c8b6e8,100:1b1724&height=3" alt="" width="100%" />
 
-<!-- ───────────────────────── V. GITHUB STATISTICS ───────────────────────── -->
+<!-- ─────────── CONTRIBUTION CALENDAR · ACTIVITY GRAPH · PAC-MAN ─────────── -->
 
-<img src="assets/section-stats.svg" alt="V. GitHub Statistics" width="100%" />
+<sub>✦ &nbsp; <strong>C O N T R I B U T I O N S &nbsp; &amp; &nbsp; A C T I V I T Y</strong> &nbsp; · &nbsp; <em>live telemetry</em> &nbsp; ✦</sub>
 
 <p>
   <a href="https://github.com/AzizZindani11">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=AzizZindani11&show_icons=true&hide_border=false&bg_color=24202c&title_color=f4ede2&text_color=d8c7b4&icon_color=c8b6e8&border_color=63537a&border_radius=7" alt="AzizZindani11 GitHub Stats" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AzizZindani11">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzizZindani11&layout=compact&hide_border=false&bg_color=24202c&title_color=f4ede2&text_color=d8c7b4&border_color=63537a&border_radius=7" alt="AzizZindani11 Top Languages" />
+    <img src="https://ghchart.rshah.org/c8b6e8/AzizZindani11" alt="Live lavender GitHub contribution calendar for AzizZindani11" width="90%" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/AzizZindani11">
-    <img src="https://streak-stats.demolab.com?user=AzizZindani11&background=24202c&border=63537a&stroke=4e3f63&ring=c8b6e8&fire=e2aebe&currStreakNum=f4ede2&sideNums=f4ede2&currStreakLabel=c8b6e8&sideLabels=d8c7b4&dates=b7a9c4&border_radius=7" alt="AzizZindani11 GitHub Streak Stats" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AzizZindani11&bg_color=24202c&color=d8c7b4&line=c8b6e8&point=e2aebe&area=true&area_color=846ea2&title_color=f4ede2&border_color=63537a&hide_border=false&height=210&custom_title=AzizZindani11%20%E2%80%94%20Activity%20Graph" alt="AzizZindani11 Contribution Activity Graph" width="96%" />
   </a>
-</p>
-
-<img src="assets/divider-lace-floral.svg" alt="" width="100%" />
-
-<!-- ───────────────────────── VI. ACTIVITY & PAC-MAN ───────────────────────── -->
-
-<img src="assets/section-activity.svg" alt="VI. Activity & Pac-Man" width="100%" />
-
-<p>
-  <strong>Live Contribution Activity Graph</strong>
-</p>
-
-<p>
-  <a href="https://github.com/AzizZindani11">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AzizZindani11&bg_color=24202c&color=d8c7b4&line=c8b6e8&point=e2aebe&area=true&area_color=846ea2&title_color=f4ede2&border_color=63537a&hide_border=false&custom_title=AzizZindani11%20%E2%80%94%20Contribution%20Activity" alt="AzizZindani11 Contribution Activity Graph" width="100%" />
-  </a>
-</p>
-
-<p>
-  <sub><em>Decorative botanical divider below — illustrative artwork only, not live contribution data.</em></sub>
-</p>
-
-<p>
-  <img src="assets/contrib-motif-decorative.svg" alt="Illustrative sage-moss botanical grid motif — decorative artwork only, not live GitHub contribution data" width="100%" />
-</p>
-
-<p>
-  <strong>Pac-Man Contribution Animation</strong>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man contribution graph animation for AzizZindani11" src="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph.svg" width="100%" />
+  <img alt="Pac-Man contribution graph animation for AzizZindani11" src="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/pacman-contribution-graph.svg" width="94%" />
 </picture>
 
-<!--
-  Optional — if you'd like to keep your existing Snake animation too, uncomment below:
+<!-- ─────────── COMPACT FOOTER (capsule-render) ─────────── -->
 
-  <details>
-    <summary><sub><em>✦ Also view the classic Snake contribution animation</em></sub></summary>
-    <br />
-    <img src="https://raw.githubusercontent.com/AzizZindani11/AzizZindani11/output/snake.svg" alt="Snake contribution animation for AzizZindani11" width="100%" />
-  </details>
--->
+<br/>
 
-<br />
-
-<!-- ───────────────────────── FOOTER ───────────────────────── -->
-
-<img src="assets/footer-reverie.svg" alt="Still blooming quietly — learning, building, designing. Aziz Zindani · @AzizZindani11 · Reze: Floral Reverie" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c8b6e8,35:7b6696,70:3a2e52,100:1b1724&height=78&section=footer&text=Still%20blooming%20quietly%20%E2%80%94%20learning%2C%20building%2C%20designing.&fontSize=13&fontColor=f4ede2&fontAlignY=72&animation=twinkling" alt="Still blooming quietly — learning, building, designing." width="100%" />
 
 </div>
