@@ -73,7 +73,7 @@
 </p>
 
 <p>
-  <img src="assets/badge-html5.svg" alt="HTML5 — Structure" width="168" />&nbsp;&nbsp;<img src="assets/badge-css3.svg" alt="CSS3 — Styling" width="168" />&nbsp;&nbsp;<img src="assets/badge-javascript.svg" alt="JavaScript — Scripting" width="168" />&nbsp;&nbsp;<img src="assets/badge-cplusplus.svg" alt="C++ — Programming" width="168" />&nbsp;&nbsp;<img src="assets/badge-figma.svg" alt="Figma — UI & Design" width="168" />
+  <img src="assets/badge-html5.svg" alt="HTML5 — Structure" width="154" />&nbsp;<img src="assets/badge-css3.svg" alt="CSS3 — Styling" width="154" />&nbsp;<img src="assets/badge-javascript.svg" alt="JavaScript — Scripting" width="154" />&nbsp;<img src="assets/badge-cplusplus.svg" alt="C++ — Programming" width="154" />&nbsp;<img src="assets/badge-figma.svg" alt="Figma — UI & Design" width="154" />
 </p>
 
 <img src="assets/divider-lace-floral.svg" alt="" width="100%" />
@@ -89,16 +89,16 @@
 <!-- TODO: Replace the 3 placeholder URLs below (Instagram, Facebook, LinkedIn) with your real handles. -->
 <p>
   <a href="https://instagram.com/REPLACE_WITH_INSTAGRAM_HANDLE">
-    <img src="assets/social-instagram.svg" alt="Instagram" width="196" />
-  </a>&nbsp;&nbsp;
+    <img src="assets/social-instagram.svg" alt="Instagram" width="186" />
+  </a>&nbsp;
   <a href="https://github.com/AzizZindani11">
-    <img src="assets/social-github.svg" alt="GitHub — @AzizZindani11" width="196" />
-  </a>&nbsp;&nbsp;
+    <img src="assets/social-github.svg" alt="GitHub — @AzizZindani11" width="186" />
+  </a>&nbsp;
   <a href="https://facebook.com/REPLACE_WITH_FACEBOOK_HANDLE">
-    <img src="assets/social-facebook.svg" alt="Facebook" width="196" />
-  </a>&nbsp;&nbsp;
+    <img src="assets/social-facebook.svg" alt="Facebook" width="186" />
+  </a>&nbsp;
   <a href="https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_HANDLE">
-    <img src="assets/social-linkedin.svg" alt="LinkedIn" width="196" />
+    <img src="assets/social-linkedin.svg" alt="LinkedIn" width="186" />
   </a>
 </p>
 
